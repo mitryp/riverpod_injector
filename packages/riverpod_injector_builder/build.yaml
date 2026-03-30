@@ -1,0 +1,12 @@
+builders:
+  riverpod_injector:
+    import: "package:riverpod_injector_builder/builder.dart"
+    builder_factories: ["riverpodInjectorBuilder"]
+    build_extensions:
+      "$lib$": ["services.g.dart"]
+    auto_apply: dependents
+    build_to: source
+    required_inputs: [".g.dart"]
+    defaults:
+      options:
+        output: services.g.dart

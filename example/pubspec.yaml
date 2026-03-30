@@ -1,0 +1,20 @@
+name: example
+description: Example project for riverpod_injector.
+publish_to: none
+version: 0.0.1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  riverpod: ^3.1.0
+  riverpod_annotation: ^4.0.0
+  riverpod_injector_annotation:
+    path: ../packages/riverpod_injector_annotation
+
+dev_dependencies:
+  riverpod_injector_builder:
+    path: ../packages/riverpod_injector_builder
+  riverpod_generator: ^4.0.0+1
+  build_runner: ^2.12.2
+  lints: ^6.0.0
